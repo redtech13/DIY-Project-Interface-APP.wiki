@@ -1,0 +1,33 @@
+= Protocol between microcontroller and app
+These rules are applied in sending and receiving, names may be reused in code, but do not use same format for information
+
+== Module Info
+Starts with signifier: ´
+Ends with signifier: `
+Parameters are split with signifier: ;
+
+=== On Build
+* Parameter 1: Type of Module (byte)
+* Parameter 2: Width of Module (byte)
+* Parameter 3: Height of Module (byte)
+* Parameter 4 (optional): Title (String)
+* additional module specific ones ...
+
+* Example: ´4;2;1;Display`
+
+=== On Update
+* Parameter 1: Id reference to module
+* Parameter 2: Information for first parameter of module
+* etc... depending on module
+
+* Example: ´8;Hello World`
+
+== Build Info
+* String containing layout and module information
+* Is send on each connection and is not further needed in session
+* Starts with signifier: _-_ (underscore dash underscore)
+* Ends with signifier: ___ (underscore underscore underscore)
+* First module info contains general layout information
+* * Parameter 1: Amount of columns
+
+* Example: _-_´4`*3;3;1;Name`´15;4;2;Activation`___
