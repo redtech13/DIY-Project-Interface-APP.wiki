@@ -30,4 +30,4 @@ Parameters are split with signifier: ;
 * First module info contains general layout information
 * * Parameter 1: Amount of columns
 
-* Example: _-_´4`*3;3;1;Name`´15;4;2;Activation`___
+* Example: _-_´4`´3;3;1;Name`´15;4;2;Activation`___
