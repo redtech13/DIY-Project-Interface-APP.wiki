@@ -2,9 +2,10 @@
 These rules are applied in sending and receiving, names may be reused in code, but do not use same format for information
 
 == Handshake
-* App To uC: Request Version:                   DiAv
-* uC To App: Sends compatibility and version:   DiAv<version>   ex. => <version> = 1 => DiAv1
-* App To uC: Initialize and ready uC for comm:  DiAi
+* App To uC (Request Version):                   DiAv
+* uC To App (Sends compatibility and version):   DiAv<version>   
+ex. => <version> = 1 => DiAv1
+* App To uC (Initialize and ready uC for comm):  DiAi
 
 == Module Info
 Starts with signifier: ´
