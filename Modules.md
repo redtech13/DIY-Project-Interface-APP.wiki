@@ -48,11 +48,11 @@ Modules that send additional information
 
 **_Param:**
 
-| ArrayList<String> | _Param | Enthält modulspezifische Parameter                           |
-| ----------------- | ------ | ------------------------------------------------------------ |
-| int               | TypID  | Die ID des Moduls, welche Module unterscheidet<br />Hier immer 1 |
-| String            | Name   | Name des Moduls                                              |
-| String            | Text   | Text der im Modul angezeigt werden soll                      |
+| ArrayList<String> | Name  | Enthält modulspezifische Parameter                           |
+| ----------------- | ----- | ------------------------------------------------------------ |
+| int               | TypID | Die ID des Moduls, welche Module unterscheidet<br />Hier immer 1 |
+| String            | Name  | Name des Moduls                                              |
+| String            | Text  | Text der im Modul angezeigt werden soll                      |
 
 ## ModuleNumber
 
@@ -65,7 +65,7 @@ Modules that send additional information
 
 **_Param:**
 
-| ArrayList<String> | _Param | Enthält modulspezifische Parameter                           |
+| ArrayList<String> | Name   | Enthält modulspezifische Parameter                           |
 | ----------------- | ------ | ------------------------------------------------------------ |
 | int               | TypID  | Die ID des Moduls, welche Module unterscheidet<br />Hier immer 2 |
 | String            | Name   | Name des Moduls                                              |
@@ -83,7 +83,7 @@ Modules that send additional information
 
 **_Param:**
 
-| ArrayList<String> | _Param      | Enthält modulspezifische Parameter                           |
+| ArrayList<String> | Name        | Enthält modulspezifische Parameter                           |
 | ----------------- | ----------- | ------------------------------------------------------------ |
 | int               | TypID       | Die ID des Moduls, welche Module unterscheidet<br />Hier immer 3 |
 | String            | Name        | Name des Moduls                                              |
@@ -102,9 +102,9 @@ Modules that send additional information
 
 **_Param:**
 
-| ArrayList<String> | _Param | Enthält modulspezifische Parameter                           |
-| ----------------- | ------ | ------------------------------------------------------------ |
-| int               | TypID  | Die ID des Moduls, welche Module unterscheidet<br />Hier immer 4 |
-| String            | Name   | Name des Moduls                                              |
-| String            | Title  | Titel der im Modul groß angezeigt werden soll                |
+| ArrayList<String> | Name  | Enthält modulspezifische Parameter                           |
+| ----------------- | ----- | ------------------------------------------------------------ |
+| int               | TypID | Die ID des Moduls, welche Module unterscheidet<br />Hier immer 4 |
+| String            | Name  | Name des Moduls                                              |
+| String            | Title | Titel der im Modul groß angezeigt werden soll                |
 
