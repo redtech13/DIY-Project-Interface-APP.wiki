@@ -59,9 +59,9 @@ Now the different parameters for the respective modules:
 | ArrayList\<String> | Name  | Contains module-specific parameters                          |
 | ------------------ | ----- | ------------------------------------------------------------ |
 | int                | TypID | The ID of the module, which distinguishes modules<br />Here always 1 |
+| String             | Name  | Module name                                                  |
 | (optional)         |       |                                                              |
 | String             | Text  | Text to be displayed in the module                           |
-| String             | Name  | Module name                                                  |
 
 #### ModuleNumber
 
@@ -70,10 +70,10 @@ Now the different parameters for the respective modules:
 | ArrayList\<String> | Name   | Contains module-specific parameters                          |
 | ------------------ | ------ | ------------------------------------------------------------ |
 | int                | TypID  | The ID of the module, which distinguishes modules<br />Here always 2 |
+| String             | Name   | Module name                                                  |
+| String             | Unit   | Unit to be displayed under the number                        |
 | (optional)         |        |                                                              |
 | int                | Number | Number to be displayed in the module                         |
-| String             | Unit   | Unit to be displayed under the number                        |
-| String             | Name   | Module name                                                  |
 
 #### ModuleSlider
 
@@ -82,9 +82,9 @@ Now the different parameters for the respective modules:
 | ArrayList\<String> | Name        | Contains module-specific parameters                          |
 | ------------------ | ----------- | ------------------------------------------------------------ |
 | int                | TypID       | The ID of the module, which distinguishes modules<br />Here always 3 |
+| String             | Name        | Module name                                                  |
 | (optional)         |             |                                                              |
 | int                | SliderValue | Value of the slider at initialization                        |
-| String             | Name        | Module name                                                  |
 
 ---
 
@@ -95,9 +95,9 @@ Now the different parameters for the respective modules:
 | ArrayList\<String> | Name  | Contains module-specific parameters                          |
 | ------------------ | ----- | ------------------------------------------------------------ |
 | int                | TypID | The ID of the module, which distinguishes modules<br />Here always 4 |
+| String             | Name  | Module name                                                  |
 | (optional)         |       |                                                              |
 | String             | Title | Title to be displayed large in the module                    |
-| String             | Name  | Module name                                                  |
 
 # Update process of the modules
 
@@ -110,17 +110,14 @@ When `Module.updateInformation(ArrayList<String> receivedStrings)` is called fol
 | ArrayList\<String> | Name | Contains module-specific parameters |
 | ------------------ | ---- | ----------------------------------- |
 | String             | Text | Text to be displayed in the module  |
-| String             | Name | Module name                         |
 
 #### ModuleNumber
 
 **_Param:**
 
-| ArrayList\<String> | Name   | Contains module-specific parameters   |
-| ------------------ | ------ | ------------------------------------- |
-| int                | Number | Number to be displayed in the module  |
-| String             | Unit   | Unit to be displayed under the number |
-| String             | Name   | Module name                           |
+| ArrayList\<String> | Name   | Contains module-specific parameters  |
+| ------------------ | ------ | ------------------------------------ |
+| int                | Number | Number to be displayed in the module |
 
 #### ModuleSlider
 
@@ -129,9 +126,6 @@ When `Module.updateInformation(ArrayList<String> receivedStrings)` is called fol
 | ArrayList\<String> | Name        | Contains module-specific parameters   |
 | ------------------ | ----------- | ------------------------------------- |
 | int                | SliderValue | Value of the slider at initialization |
-| String             | Name        | Module name                           |
-
----
 
 #### ModuleTitle
 
@@ -140,7 +134,6 @@ When `Module.updateInformation(ArrayList<String> receivedStrings)` is called fol
 | ArrayList\<String> | Name  | Contains module-specific parameters       |
 | ------------------ | ----- | ----------------------------------------- |
 | String             | Title | Title to be displayed large in the module |
-| String             | Name  | Module name                               |
 
 # Checking updates of the modules
 
