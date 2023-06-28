@@ -37,7 +37,7 @@ Modules that send additional information
 
 ***
 
-# Initialisisation of Modules
+# Initialisation of Modules
 
 The modules are initialized via the function call of a Modules instance
 
