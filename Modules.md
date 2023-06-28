@@ -7,21 +7,23 @@
 ## Display
 Modules that display information
 
-| Type Id | Type          | Description                           |
-| ------- | ------------- | ------------------------------------- |
-| 1       | Simple Text   | Shows simple string                   |
-| 2       | Simple Number | Shows simple number, may contain unit |
-| 3       | Slider        | Shows slider                          |
-| 4       | Title         | Shows big Text Broadcast              |
+| Type Id | Type               | Description                           |
+| ------- | ------------------ | ------------------------------------- |
+| 1       | Simple Text        | Shows simple string                   |
+| 2       | Simple Number      | Shows simple number, may contain unit |
+| 3       | Slider             | Shows slider                          |
+| 4       | Title              | Shows big Text Broadcast              |
+| 5       | ModuleToggleButton | Shows Button that can be toggled      |
 ***
 ## Edit
 Modules that display information and change that information
 
-| Type Id | Type          | Description                           |
-| ------- | ------------- | ------------------------------------- |
-| 1       | Simple Text   | Shows simple string                   |
-| 2       | Simple Number | Shows simple number, may contain unit |
-| 3       | Slider        | Shows slider                          |
+| Type Id | Type               | Description                           |
+| ------- | ------------------ | ------------------------------------- |
+| 1       | Simple Text        | Shows simple string                   |
+| 2       | Simple Number      | Shows simple number, may contain unit |
+| 3       | Slider             | Shows slider                          |
+| 5       | ModuleToggleButton | Shows Button that can be toggled      |
 ***
 ## Control
 Modules that only change information
@@ -114,7 +116,7 @@ Now the different parameters for the respective modules:
 
 | ArrayList\<String>     | Name   | Contains module-specific parameters                          |
 | ---------------------- | ------ | ------------------------------------------------------------ |
-| int                    | TypID  | The ID of the module, which distinguishes modules<br />Here always 4 |
+| int                    | TypID  | The ID of the module, which distinguishes modules<br />Here always 5 |
 | int                    | Width  | pxWidth of the module                                        |
 | int                    | Height | pxHeight of the module                                       |
 | String                 | Name   | Module name                                                  |
