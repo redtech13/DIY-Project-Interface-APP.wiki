@@ -56,12 +56,15 @@ Now the different parameters for the respective modules:
 
 **_Param:**
 
-| ArrayList\<String> | Name  | Contains module-specific parameters                          |
-| ------------------ | ----- | ------------------------------------------------------------ |
-| int                | TypID | The ID of the module, which distinguishes modules<br />Here always 1 |
-| String             | Name  | Module name                                                  |
-| (optional)         |       |                                                              |
-| String             | Text  | Text to be displayed in the module                           |
+| ArrayList\<String> | Name   | Contains module-specific parameters                          |
+| ------------------ | ------ | ------------------------------------------------------------ |
+| int                | TypID  | The ID of the module, which distinguishes modules<br />Here always 1 |
+| int                | Width  | pxWidth of the module                                        |
+| int                | Height | pxHeight of the module                                       |
+| String             | Name   | Module name                                                  |
+| (optional)         |        |                                                              |
+| String             | Text   | Text to be displayed in the module                           |
+
 
 #### ModuleNumber
 
@@ -70,6 +73,8 @@ Now the different parameters for the respective modules:
 | ArrayList\<String> | Name   | Contains module-specific parameters                          |
 | ------------------ | ------ | ------------------------------------------------------------ |
 | int                | TypID  | The ID of the module, which distinguishes modules<br />Here always 2 |
+| int                | Width  | pxWidth of the module                                        |
+| int                | Height | pxHeight of the module                                       |
 | String             | Name   | Module name                                                  |
 | String             | Unit   | Unit to be displayed under the number                        |
 | (optional)         |        |                                                              |
@@ -82,6 +87,8 @@ Now the different parameters for the respective modules:
 | ArrayList\<String> | Name        | Contains module-specific parameters                          |
 | ------------------ | ----------- | ------------------------------------------------------------ |
 | int                | TypID       | The ID of the module, which distinguishes modules<br />Here always 3 |
+| int                | Width  | pxWidth of the module                                        |
+| int                | Height | pxHeight of the module                                       |
 | String             | Name        | Module name                                                  |
 | (optional)         |             |                                                              |
 | int                | SliderValue | Value of the slider at initialization                        |
@@ -95,6 +102,8 @@ Now the different parameters for the respective modules:
 | ArrayList\<String> | Name  | Contains module-specific parameters                          |
 | ------------------ | ----- | ------------------------------------------------------------ |
 | int                | TypID | The ID of the module, which distinguishes modules<br />Here always 4 |
+| int                | Width  | pxWidth of the module                                        |
+| int                | Height | pxHeight of the module                                       |
 | String             | Name  | Module name                                                  |
 | (optional)         |       |                                                              |
 | String             | Title | Title to be displayed large in the module                    |
