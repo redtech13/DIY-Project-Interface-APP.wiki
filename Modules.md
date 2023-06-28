@@ -108,6 +108,19 @@ Now the different parameters for the respective modules:
 | (optional)         |       |                                                              |
 | String             | Title | Title to be displayed large in the module                    |
 
+#### ModuleToggleButton
+
+**_Param:**
+
+| ArrayList\<String>     | Name   | Contains module-specific parameters                          |
+| ---------------------- | ------ | ------------------------------------------------------------ |
+| int                    | TypID  | The ID of the module, which distinguishes modules<br />Here always 4 |
+| int                    | Width  | pxWidth of the module                                        |
+| int                    | Height | pxHeight of the module                                       |
+| String                 | Name   | Module name                                                  |
+| (optional)             |        |                                                              |
+| Bool (1=True, 0=False) | Active | State of the ToggleButton (initial state is false)           |
+
 # Update process of the modules
 
 When `Module.updateInformation(ArrayList<String> receivedStrings)` is called following parameters can be passed, leave null if not given:
@@ -143,6 +156,14 @@ When `Module.updateInformation(ArrayList<String> receivedStrings)` is called fol
 | ArrayList\<String> | Name  | Contains module-specific parameters       |
 | ------------------ | ----- | ----------------------------------------- |
 | String             | Title | Title to be displayed large in the module |
+
+#### ModuleToggleButton
+
+**_Param:**
+
+| ArrayList\<String>     | Name   | Contains module-specific parameters |
+| ---------------------- | ------ | ----------------------------------- |
+| Bool (1=True, 0=False) | Active | State of the ToggleButton           |
 
 # Checking updates of the modules
 
